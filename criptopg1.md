@@ -45,7 +45,7 @@
                    texto  =  texto  +  `
                   
                     <div class = "media">
-                        <img src = "coin.jpg" class = "align-self-center mr-3" alt = "coin" width = "100" height = "60">
+                        <img src = "https://github.com/ReginaL10/cripto/wiki/coin.image" class = "align-self-center mr-3" alt = "coin" width = "100" height = "60">
                         <div class = "media-body">
                         <h5 class = "mt-2"> $ { api . dados [ i ] . nome } </h5>
                         <p> $ { api . dados [ i ] . símbolo } </p>
